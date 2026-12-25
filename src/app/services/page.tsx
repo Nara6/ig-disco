@@ -1,10 +1,11 @@
-import ComingSoon from "@/components/ui/ComingSoon";
+import { redirect } from "next/navigation";
 
 export const metadata = {
   title: "Services | IGDISCO",
-  description: "Explore our services.",
+  description: "IGDISCO services across DevOps, Infrastructure, Security, Cloud and Operations.",
 };
 
+// The services list lives on the home page.
 export default function ServicesPage() {
-  return <ComingSoon title="Services" />;
+  redirect("/#catalog");
 }

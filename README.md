@@ -37,8 +37,11 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ## Consultation requests
 
-Copy `.env.example` to `.env.local` and configure `CONTACT_WEBHOOK_URL` with a
-server-side service that accepts consultation requests as JSON. The endpoint
-receives `name`, `email`, `meetingType`, `date`, and `message`. Keep this URL
-private. Until it is configured, the form preserves entered details and reports
-that the request could not be sent; it never simulates a successful booking.
+The consultation form emails each request to the team through Amazon SES.
+Copy `.env.example` to `.env.local` and set `SES_SMTP_ENDPOINT`,
+`SES_SMTP_USERNAME` and `SES_SMTP_PASSWORD` (the SMTP settings from SES, not
+AWS access keys), `CONTACT_FROM_EMAIL` (an address verified in SES) and
+`CONTACT_TO_EMAIL` (where requests arrive). Replies to the email go to the
+person who filled in the form. Until these are set, the form keeps the entered
+details and reports that the request could not be sent; it never simulates a
+successful booking.

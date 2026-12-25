@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import Header from "@/components/layout/Header";
-import Footer from "@/components/layout/Footer";
+import Footer from "@/components/v3/Footer";
 
 export const metadata: Metadata = {
     title: "Terms of Use | IGDISCO",
@@ -209,6 +208,7 @@ export default function TermsOfUse() {
                     </div>
                 </div>
             </main>
+            <Footer />
         </>
     );
 }
