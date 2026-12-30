@@ -16,45 +16,24 @@ export default function Certifications() {
           <ul style={{ flex: "1 1 448px", minWidth: "0", listStyle: "none", margin: "0", padding: "0", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(77px, 1fr))", gap: "22px 6px" }}>
             <li style={{ textAlign: "center" }}>
               <img src="/assets/v3/saa.png" alt="AWS Certified Solutions Architect – Associate" style={{ width: "70px", height: "70px", objectFit: "contain", display: "block", margin: "0 auto" }} />
-              <span style={{ display: "block", marginTop: "8px", fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif", fontSize: "17.5px", fontWeight: "700", color: "#0a1020", fontVariantNumeric: "tabular-nums" }}>
-                × 5
-              </span>
             </li>
             <li style={{ textAlign: "center" }}>
               <img src="/assets/v3/hw.png" alt="Huawei Cloud HCIA-Cloud Service" style={{ width: "70px", height: "70px", objectFit: "contain", display: "block", margin: "0 auto" }} />
-              <span style={{ display: "block", marginTop: "8px", fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif", fontSize: "17.5px", fontWeight: "700", color: "#0a1020", fontVariantNumeric: "tabular-nums" }}>
-                × 5
-              </span>
             </li>
             <li style={{ textAlign: "center" }}>
               <img src="/assets/v3/sec.png" alt="AWS Certified Security – Specialty" style={{ width: "70px", height: "70px", objectFit: "contain", display: "block", margin: "0 auto" }} />
-              <span style={{ display: "block", marginTop: "8px", fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif", fontSize: "17.5px", fontWeight: "700", color: "#0a1020", fontVariantNumeric: "tabular-nums" }}>
-                × 2
-              </span>
             </li>
             <li style={{ textAlign: "center" }}>
               <img src="/assets/v3/sap.png" alt="AWS Certified Solutions Architect – Professional" style={{ width: "70px", height: "70px", objectFit: "contain", display: "block", margin: "0 auto" }} />
-              <span style={{ display: "block", marginTop: "8px", fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif", fontSize: "17.5px", fontWeight: "700", color: "#0a1020", fontVariantNumeric: "tabular-nums" }}>
-                × 1
-              </span>
             </li>
             <li style={{ textAlign: "center" }}>
               <img src="/assets/v3/net.png" alt="AWS Certified Advanced Networking – Specialty" style={{ width: "70px", height: "70px", objectFit: "contain", display: "block", margin: "0 auto" }} />
-              <span style={{ display: "block", marginTop: "8px", fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif", fontSize: "17.5px", fontWeight: "700", color: "#0a1020", fontVariantNumeric: "tabular-nums" }}>
-                × 1
-              </span>
             </li>
             <li style={{ textAlign: "center" }}>
               <img src="/assets/v3/ops.png" alt="AWS Certified CloudOps Engineer – Associate" style={{ width: "70px", height: "70px", objectFit: "contain", display: "block", margin: "0 auto" }} />
-              <span style={{ display: "block", marginTop: "8px", fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif", fontSize: "17.5px", fontWeight: "700", color: "#0a1020", fontVariantNumeric: "tabular-nums" }}>
-                × 1
-              </span>
             </li>
             <li style={{ textAlign: "center" }}>
               <img src="/assets/v3/az.png" alt="Microsoft Certified: Azure Fundamentals" style={{ width: "70px", height: "70px", objectFit: "contain", display: "block", margin: "0 auto" }} />
-              <span style={{ display: "block", marginTop: "8px", fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif", fontSize: "17.5px", fontWeight: "700", color: "#0a1020", fontVariantNumeric: "tabular-nums" }}>
-                × 1
-              </span>
             </li>
           </ul>
         </div>

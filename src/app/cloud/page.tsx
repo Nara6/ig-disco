@@ -235,27 +235,15 @@ export default function Page() {
                 <ul style={{ listStyle: "none", margin: "26px 0 0", padding: "0", display: "flex", flexWrap: "wrap", gap: "19px 26px" }}>
                   <li style={{ textAlign: "center" }}>
                     <img src="/assets/v3/saa.png" alt="AWS Certified Solutions Architect – Associate" style={{ width: "77px", height: "77px", objectFit: "contain", display: "block", mixBlendMode: "multiply" }} />
-                    <span style={{ display: "block", marginTop: "8px", fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif", fontSize: "17.5px", fontWeight: "700", color: "#0a1020", fontVariantNumeric: "tabular-nums" }}>
-                      × 5
-                    </span>
                   </li>
                   <li style={{ textAlign: "center" }}>
                     <img src="/assets/v3/sap.png" alt="AWS Certified Solutions Architect – Professional" style={{ width: "77px", height: "77px", objectFit: "contain", display: "block", mixBlendMode: "multiply" }} />
-                    <span style={{ display: "block", marginTop: "8px", fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif", fontSize: "17.5px", fontWeight: "700", color: "#0a1020", fontVariantNumeric: "tabular-nums" }}>
-                      × 1
-                    </span>
                   </li>
                   <li style={{ textAlign: "center" }}>
                     <img src="/assets/v3/hw.png" alt="Huawei Cloud HCIA-Cloud Service" style={{ width: "77px", height: "77px", objectFit: "contain", display: "block", mixBlendMode: "multiply" }} />
-                    <span style={{ display: "block", marginTop: "8px", fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif", fontSize: "17.5px", fontWeight: "700", color: "#0a1020", fontVariantNumeric: "tabular-nums" }}>
-                      × 5
-                    </span>
                   </li>
                   <li style={{ textAlign: "center" }}>
                     <img src="/assets/v3/az.png" alt="Microsoft Certified: Azure Fundamentals" style={{ width: "77px", height: "77px", objectFit: "contain", display: "block", mixBlendMode: "multiply" }} />
-                    <span style={{ display: "block", marginTop: "8px", fontFamily: "var(--font-space-grotesk), 'Space Grotesk', sans-serif", fontSize: "17.5px", fontWeight: "700", color: "#0a1020", fontVariantNumeric: "tabular-nums" }}>
-                      × 1
-                    </span>
                   </li>
                 </ul>
                 <p style={{ margin: "26px 0 0", paddingTop: "18px", borderTop: "1px solid #d9dee8", fontSize: "16.5px", fontWeight: "600", color: "#0a1020" }}>

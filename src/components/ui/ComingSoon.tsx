@@ -6,8 +6,9 @@ import Footer from "@/components/v3/Footer";
 export default function ComingSoon({ title }: { title: string }) {
   return (
     <>
-      <div className="v3">
-        <section id="top" style={{ position: "relative", overflow: "hidden", background: "#0C51A3", color: "#ffffff", minHeight: "512px" }}>
+      {/* The page is short, so the blue area grows to fill the window and the footer sits at the bottom. */}
+      <div className="v3" style={{ flex: "1 0 auto", display: "flex", flexDirection: "column" }}>
+        <section id="top" style={{ flex: "1 0 auto", position: "relative", overflow: "hidden", background: "#0C51A3", color: "#ffffff", minHeight: "512px" }}>
           <img src="/assets/v3/logow.png" alt="" aria-hidden="true" style={{ position: "absolute", right: "-9%", bottom: "-136px", width: "min(624px, 120vw)", height: "auto", opacity: ".1", pointerEvents: "none" }} />
           <div style={{ maxWidth: "1264px", margin: "0 auto", boxSizing: "border-box", paddingLeft: "clamp(16px, 3.6vw, 51px)", paddingRight: "clamp(16px, 3.6vw, 51px)", position: "relative", paddingTop: "clamp(32px, 4vw, 58px)", paddingBottom: "clamp(45px, 4.8vw, 70px)" }}>
             <p style={{ margin: "0 0 clamp(16px, 1.92vw, 26px)", fontSize: "16.5px", fontWeight: "600", color: "#e6eefb" }}>

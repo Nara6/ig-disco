@@ -69,6 +69,12 @@
   }
 }
 
+/* On a page shorter than the window, the footer stays at the bottom of the window
+   so no empty band shows underneath it. */
+#main-content > footer.v3 {
+  margin-top: auto;
+}
+
 /* Chat helper */
 .v3-chat {
   position: fixed;
