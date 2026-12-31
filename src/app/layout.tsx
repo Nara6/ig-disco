@@ -81,9 +81,9 @@ export default function RootLayout({
               {children}
             </main>
           </div>
-          {/* The chat helper needs an Anthropic API key on the server. On the live site it stays
+          {/* The chat helper needs a Gemini API key on the server. On the live site it stays
               hidden without one; while developing it always shows, so it can be seen and styled. */}
-          {process.env.ANTHROPIC_API_KEY || process.env.NODE_ENV !== "production" ? <ChatWidget /> : null}
+          {process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY || process.env.NODE_ENV !== "production" ? <ChatWidget /> : null}
         </Providers>
       </body>
     </html>
