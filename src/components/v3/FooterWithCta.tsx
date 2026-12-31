@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
+import Year from "./Year";
 
 // Built from the approved version 3 design. Styles are inline on purpose so each page matches the design exactly.
 export default function FooterWithCta() {
@@ -48,7 +49,7 @@ export default function FooterWithCta() {
             </Link>
           </nav>
           <p style={{ margin: "0", fontSize: "14.5px" }}>
-            © 2026 IGDISCO. All rights reserved.
+            © <Year built={new Date().getFullYear()} /> IGDISCO. All rights reserved.
           </p>
         </div>
       </div>
